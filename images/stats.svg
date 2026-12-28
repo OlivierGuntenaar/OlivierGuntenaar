@@ -1941,10 +1941,10 @@
                                 <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.4701986754966887 0,2.4701986754966887 z"/>
                                 <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.4701986754966887 1.7,3.4701986754966887 z"/>
                             </g>
-                            <g transform="translate(-8.5, 9.052980132450331)">
+                            <g transform="translate(-8.5, 9.013245033112582)">
                                 <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.9470198675496686 0,2.9470198675496686 z"/>
-                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.9470198675496686 1.7,3.9470198675496686 z"/>
+                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.9867549668874176 0,2.9867549668874176 z"/>
+                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.9867549668874176 1.7,3.9867549668874176 z"/>
                             </g>
                             <g transform="translate(-10.2, 11.920529801324504)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
